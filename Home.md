@@ -1,4 +1,4 @@
-= Mathematica OEIS Package =
+#  Mathematica OEIS Package
 
 When you go on computing: if you are doing repetitive and boring things, is because you are not working in a proper way. So I decided to write some code to help myself with the worst part of my projects. And as this code began to grow and became more complex, thought it would be good idea to gather all together in the same Mathematica Package and to share it on the internet.
 
