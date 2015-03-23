@@ -5,7 +5,7 @@ When you go on computing: if you are doing repetitive and boring things, is beca
 This code includes functions that can make your life easier if you a using the information from OEIS in your archives: for citation in documents or blogs, for programming sequences, or for many other purposes.
  
 
-== Package Description: ==
+## Package Description:
 
 * '''Version''':
 ** V 1.0, 26 August 2010, Testing...
